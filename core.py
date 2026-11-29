@@ -209,7 +209,7 @@ def rank_candidates(
             },
             "discovery_paths": sorted(paths[paper.openalex_id])[:6],
         })
-    scored.sort(key=lambda row: row["score"], reverse=True)
+    scored.sort(key=lambda row: row["score"], reverse=False)
     return scored
 
 
